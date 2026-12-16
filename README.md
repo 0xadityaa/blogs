@@ -8,6 +8,7 @@ Each folder under `content/research/<slug>/` holds the self-contained scripts, d
 
 | Date | Title | Links | Research & artifacts |
 | --- | --- | --- | --- |
+| 2026-12-16 | Why Do Agent Costs Explode? | [article](https://www.0xadityaa.dev/blog/double-an-agents-steps-and-its-input-nearly-quadruples) ([markdown](content/blog/double-an-agents-steps-and-its-input-nearly-quadruples.md)) | [code & data](content/research/double-an-agents-steps-and-its-input-nearly-quadruples/), [note](content/research/double-an-agents-steps-and-its-input-nearly-quadruples.md) |
 | 2026-12-14 | Is Your LLM Judge Guessing? | [article](https://www.0xadityaa.dev/blog/is-your-llm-judge-guessing) ([markdown](content/blog/is-your-llm-judge-guessing.md)) | [code & data](content/research/is-your-llm-judge-guessing/), [note](content/research/is-your-llm-judge-guessing.md) |
 | 2026-12-11 | Is Exact Match Lying? | [article](https://www.0xadityaa.dev/blog/exact-match-would-fail-the-humans-too) ([markdown](content/blog/exact-match-would-fail-the-humans-too.md)) | [code & data](content/research/exact-match-would-fail-the-humans-too/), [note](content/research/exact-match-would-fail-the-humans-too.md) |
 | 2026-12-09 | Is Temperature Zero Deterministic? | [article](https://www.0xadityaa.dev/blog/is-temperature-zero-deterministic) ([markdown](content/blog/is-temperature-zero-deterministic.md)) | [code & data](content/research/is-temperature-zero-deterministic/), [note](content/research/is-temperature-zero-deterministic.md) |
