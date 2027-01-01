@@ -12,6 +12,8 @@ tags:
   - ai
   - llm
   - structured-outputs
+devto_url: >-
+  https://dev.to/0xadityaa/your-extraction-pipeline-can-show-0-parse-errors-while-only-29-of-answers-are-right-2md
 ---
 
 I fed 120 customer messages to a small model and got back 120 valid JSON objects. Only 35 of them (29.2%) had all five fields right, meaning every field matched the truth.
