@@ -9,6 +9,8 @@ tags:
   - ai
   - evals
   - llm
+devto_url: >-
+  https://dev.to/0xadityaa/drop-answers-below-0225-confidence-half-the-wrong-ones-go-90-of-right-stay-1bd7
 ---
 
 A 1.5B model was right 9 times out of 11 when the probability of its own answer was 0.9 or more, and 2 times out of 26 when it was under 0.1. I asked Qwen2.5-1.5B 112 trivia questions with no notes and recorded that probability for every answer it gave.
