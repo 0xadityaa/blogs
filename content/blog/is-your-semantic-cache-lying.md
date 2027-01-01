@@ -12,6 +12,8 @@ tags:
   - embeddings
   - caching
   - rag
+devto_url: >-
+  https://dev.to/0xadityaa/a-semantic-cache-at-a-085-threshold-served-the-wrong-answer-on-28-of-its-hits-3oh5
 ---
 
 "Is it safe to use castor oil at 36 weeks to induce labor?" and "Is it safe to use castor oil at 39 weeks to induce labor?" have a cosine similarity of **0.989** under MiniLM. A semantic cache with a threshold below that returns the first answer to the second asker. Those are different questions with different answers.
